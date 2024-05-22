@@ -1,6 +1,6 @@
 ## Install
 * clone the project `git clone https://github.com/Mouniraithammadi/ELasticHash.git`
-
+*  Go to project directory `cd ELasticHash`
 * install the requirements `pip -r requirements.txt`
 
 ## Custom image dataset
