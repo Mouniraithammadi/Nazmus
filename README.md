@@ -1,12 +1,10 @@
 ## Install
+* clone the project `git clone https://github.com/Mouniraithammadi/ELasticHash.git`
 
-
-`pip install elastichash`
+* install the elastichash library `pip install elastichash`
 
 ## Custom image dataset
 
-You can use the system to perform image similarity search on a custom natural image dataset. However, for reasonable 
-results, this requires a directory with enough images to index.
 
 * Go to app directory `cd dh`
 * Download model and unpack `./get_model.sh`
