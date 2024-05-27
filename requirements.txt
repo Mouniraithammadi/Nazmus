@@ -1,7 +1,5 @@
 elastichash
 tqdm 
-csv
 requests
-os
 rembg
 pillow

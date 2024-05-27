@@ -1,7 +1,7 @@
 import csv
 import requests
-import os
 from tqdm import tqdm 
+from remove_background import remove_back
 def download_image(url, filename):
     response = requests.get(url)
     if response.status_code == 200:
@@ -18,14 +18,16 @@ def main(csv_file):
         
         g_count = 1
         
-        read2 = reader
-        print(f"Downloading {str(sum([1 for i in read2]))} of images ...")
+        
+        
         for row in tqdm(reader):
             url = row['url']
             image_type = row['type']
             if url:
-                image_filename = f"dh/images/{image_type}_{g_count}.jpg"
-                download_image(url, image_filename)
+                image_jpg = f"dh/images/{image_type}_{g_count}.jpg"
+                image_png = f"dh/images/{image_type}_{g_count}_2.png"
+                download_image(url, image_jpg)
+                remove_back(image_jpg ,image_png )
                 g_count += 1
 
 if __name__ == "__main__":

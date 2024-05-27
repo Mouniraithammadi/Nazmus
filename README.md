@@ -1,13 +1,13 @@
 ## Install
-* clone the project `git clone https://github.com/Mouniraithammadi/ELasticHash.git`
-*  Go to project directory `cd ELasticHash`
-* install the requirements `pip -r requirements.txt`
+* clone the project `https://github.com/Mouniraithammadi/Nazmus.git`
+*  Go to project directory `cd Nazmus`
+* install the requirements `pip install -r requirements.txt`
 
 ## Custom image dataset
 
 
 * Go to app directory `cd dh`
-* Download the model and unpack `./get_model.sh`
+* Download the model and unpack `./get_model.sh` and make sur the zip packages is instaled in your machine, you can try `sudo apt install zip`
 * (way 1)copy the images to this directory of the images `ELASTIC/dh/images/`
 * Start containers `docker-compose up -d`
 * Wait until you see a json text in this URL [localhost:9200](http://localhost:9200) or use the machine address IP with `:9200` 
@@ -19,8 +19,7 @@
 ## Help
 * if the file `images.zip` is so big, you can use way 2
 * (way 2) download the images and prepare them for the elastic search :
- - run `python download.py` to download the images and save them in images folder
- - run `python remove_background.py` to add the same images but without backgrounds for more search performance
+ - run `python download.py` to download the images and save them in images folder,and add the same images but without backgrounds for more search performance
 # Note 
  the `images.zip` is the same files that were downloaded in the way 2
  "If you have any problems or issues, please feel free to ask."
