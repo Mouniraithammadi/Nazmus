@@ -26,7 +26,7 @@
 ## Help-2
 -use kaggle dataset
 - install kaggl;e library using `pip install kaggle`
-- set up your kaggle credential `mkdir -p ~/.kaggle
-                                 mv /path/to/downloaded/kaggle.json ~/.kaggle/
-                                 chmod 600 ~/.kaggle/kaggle.json`
+- set up your kaggle credential `mkdir -p ~/.kaggle`
+                                 `mv /path/to/downloaded/kaggle.json ~/.kaggle/`
+                                 `chmod 600 ~/.kaggle/kaggle.json`
 - run `dataset.py`
