@@ -29,4 +29,4 @@
 - set up your kaggle credential `mkdir -p ~/.kaggle`
                                  `mv /path/to/downloaded/kaggle.json ~/.kaggle/`
                                  `chmod 600 ~/.kaggle/kaggle.json`
-- run `dataset.py`
+- run `python dataset.py`
